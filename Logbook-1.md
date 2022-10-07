@@ -7,6 +7,7 @@
 4. What is branching
 5. What is a pull request
 6. What is an Issue
+#
 
 1. Github is a cloud-based service that allows developers to store and manage their code
 2. Commits are done locally, push or pushing pushes any recent change made to the local repository to GitHub, and pull or pulling is a request to download content from another remote repository
