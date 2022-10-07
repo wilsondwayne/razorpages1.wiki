@@ -8,7 +8,9 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+1. Github is a cloud-based service that allows developers to store and manage their code
+2. Commits are done locally, push or pushing pushes any recent change made to the local repository to GitHub, and pull or pulling is a request to download content from another remote repository
+3. A clone in git is a copy of a repository at another location.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
