@@ -12,10 +12,15 @@
 1. Github is a cloud-based service that allows developers to store and manage their code
 2. Commits are done locally, push or pushing pushes any recent change made to the local repository to GitHub, and pull or pulling is a request to download content from another remote repository
 3. A clone in git is a copy of a repository at another location.
+4. Branching is a visual pointer to all the changes, after every change a new branch is made.
+5. A pull request allows other developers to see what other changes you have made and punched to a branch.
+6. Issues allow you to track your work where changes have been made.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
+#
+Code minification is where you remove unnecessary lines of code. The reason why this is useful is minification reduces the file size 
+and it also reduces the bandwidth of the network requests.
 
-[INSERT ANSWER HERE]
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
