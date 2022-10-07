@@ -17,7 +17,7 @@
 6. Issues allow you to track your work where changes have been made.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
-#
+
 Code minification is where you remove unnecessary lines of code. The reason why this is useful is minification reduces the file size 
 and it also reduces the bandwidth of the network requests.
 
