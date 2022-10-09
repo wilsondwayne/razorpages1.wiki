@@ -24,7 +24,7 @@ and it also reduces the bandwidth of the network requests.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
-#
+
 Bootstrap is a CSS framework for the creation of websites, it includes HTML and CSS design templates for typography, forms, buttons, tables etc
 There are 12 columns in the bootstrap grid system.
 
