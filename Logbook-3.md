@@ -89,7 +89,15 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+#
+
+Database first is one of the ways to create an entity model, the database-first approach gives an alternative approach by creating classes from the existing database 
+
+The model-first approach allows you to create a new model using the entity framework designer and then generate a database from the model.
+
+The code first 
+
+
 
 ## Question 7 (2 mark): 
 
